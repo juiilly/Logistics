@@ -1,0 +1,16 @@
+<header class="topbar">
+  <a class="brand" routerLink="/team-members">
+    <span class="brand-mark">L</span>
+    <span>Logistics Operations</span>
+  </a>
+
+  <nav *ngIf="auth.isLoggedIn()">
+    <a routerLink="/team-members">Team</a>
+    <button class="btn-secondary" type="button" (click)="logout()">Logout</button>
+  </nav>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+

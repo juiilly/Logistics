@@ -1,0 +1,15 @@
+D:\Logistics\backend\src\Logistics.Application\bin\Debug\net8.0\Logistics.Application.deps.json
+D:\Logistics\backend\src\Logistics.Application\bin\Debug\net8.0\Logistics.Application.dll
+D:\Logistics\backend\src\Logistics.Application\bin\Debug\net8.0\Logistics.Application.pdb
+D:\Logistics\backend\src\Logistics.Application\bin\Debug\net8.0\Logistics.Domain.dll
+D:\Logistics\backend\src\Logistics.Application\bin\Debug\net8.0\Logistics.Domain.pdb
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistics.Application.csproj.AssemblyReference.cache
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistics.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistics.Application.AssemblyInfoInputs.cache
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistics.Application.AssemblyInfo.cs
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistics.Application.csproj.CoreCompileInputs.cache
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistic.475C1419.Up2Date
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistics.Application.dll
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\refint\Logistics.Application.dll
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\Logistics.Application.pdb
+D:\Logistics\backend\src\Logistics.Application\obj\Debug\net8.0\ref\Logistics.Application.dll

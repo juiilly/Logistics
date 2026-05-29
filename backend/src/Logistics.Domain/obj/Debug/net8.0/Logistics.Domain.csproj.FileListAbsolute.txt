@@ -1,0 +1,11 @@
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.AssemblyInfoInputs.cache
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.AssemblyInfo.cs
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.csproj.CoreCompileInputs.cache
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.dll
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\refint\Logistics.Domain.dll
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\Logistics.Domain.pdb
+D:\Logistics\backend\src\Logistics.Domain\bin\Debug\net8.0\Logistics.Domain.deps.json
+D:\Logistics\backend\src\Logistics.Domain\bin\Debug\net8.0\Logistics.Domain.dll
+D:\Logistics\backend\src\Logistics.Domain\bin\Debug\net8.0\Logistics.Domain.pdb
+D:\Logistics\backend\src\Logistics.Domain\obj\Debug\net8.0\ref\Logistics.Domain.dll

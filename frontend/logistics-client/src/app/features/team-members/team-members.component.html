@@ -1,0 +1,104 @@
+<section class="page">
+  <div class="page-header">
+    <div>
+      <p class="eyebrow">Fleet, warehouse, and dispatch contacts</p>
+      <h1>Team Members</h1>
+    </div>
+
+    <div class="actions">
+      <button class="btn-secondary" type="button" (click)="exportExcel()" [disabled]="!members.length">Excel</button>
+      <button class="btn-secondary" type="button" (click)="exportWord()" [disabled]="!members.length">Word</button>
+      <button class="btn-secondary" type="button" (click)="exportPdf()" [disabled]="!members.length">PDF</button>
+      <button class="btn-primary" type="button" (click)="openAdd()">Add Member</button>
+    </div>
+  </div>
+
+  <p class="error" *ngIf="error">{{ error }}</p>
+
+  <div class="table-panel">
+    <div class="loading" *ngIf="loading">Loading team members...</div>
+
+    <table *ngIf="!loading && members.length">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Contact</th>
+          <th>Address</th>
+          <th class="action-col">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let member of members">
+          <td>{{ member.name }}</td>
+          <td>{{ member.emails.join(', ') || '-' }}</td>
+          <td>{{ member.contacts.join(', ') || '-' }}</td>
+          <td>{{ member.addresses.join(' | ') || '-' }}</td>
+          <td class="row-actions">
+            <button class="btn-secondary" type="button" (click)="openEdit(member)">Edit</button>
+            <button class="btn-danger" type="button" (click)="delete(member)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="empty" *ngIf="!loading && !members.length">
+      No team members yet.
+    </div>
+  </div>
+</section>
+
+<div class="modal-backdrop" *ngIf="modalOpen">
+  <form class="modal" (ngSubmit)="save()">
+    <div class="modal-header">
+      <h2>{{ editingMember ? 'Edit Team Member' : 'Add Team Member' }}</h2>
+      <button class="icon-button" type="button" aria-label="Close" (click)="closeModal()">x</button>
+    </div>
+
+    <div class="field">
+      <label for="name">Name</label>
+      <input id="name" name="name" [(ngModel)]="form.name" required>
+    </div>
+
+    <div class="entry-section">
+      <div class="entry-title">
+        <label>Email</label>
+        <button class="btn-secondary" type="button" (click)="addEntry('emails')">Add</button>
+      </div>
+      <div class="entry-row" *ngFor="let email of form.emails; let i = index; trackBy: trackByIndex">
+        <input [name]="'email' + i" type="email" [(ngModel)]="form.emails[i]">
+        <button class="btn-danger" type="button" (click)="removeEntry('emails', i)">Remove</button>
+      </div>
+    </div>
+
+    <div class="entry-section">
+      <div class="entry-title">
+        <label>Contact</label>
+        <button class="btn-secondary" type="button" (click)="addEntry('contacts')">Add</button>
+      </div>
+      <div class="entry-row" *ngFor="let contact of form.contacts; let i = index; trackBy: trackByIndex">
+        <input [name]="'contact' + i" [(ngModel)]="form.contacts[i]">
+        <button class="btn-danger" type="button" (click)="removeEntry('contacts', i)">Remove</button>
+      </div>
+    </div>
+
+    <div class="entry-section">
+      <div class="entry-title">
+        <label>Address</label>
+        <button class="btn-secondary" type="button" (click)="addEntry('addresses')">Add</button>
+      </div>
+      <div class="entry-row" *ngFor="let address of form.addresses; let i = index; trackBy: trackByIndex">
+        <textarea [name]="'address' + i" [(ngModel)]="form.addresses[i]"></textarea>
+        <button class="btn-danger" type="button" (click)="removeEntry('addresses', i)">Remove</button>
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn-secondary" type="button" (click)="closeModal()">Cancel</button>
+      <button class="btn-primary" type="submit" [disabled]="saving">
+        {{ saving ? 'Saving...' : 'Save' }}
+      </button>
+    </div>
+  </form>
+</div>
+
